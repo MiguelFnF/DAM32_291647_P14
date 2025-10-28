@@ -1,0 +1,39 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "titulo": "¿Qué es React Native?",
+      "contenido": "React Native es un framework de código abierto creado por Meta (anteriormente Facebook). Permite desarrollar aplicaciones móviles usando JavaScript y React.",
+      "autor": "María González",
+      "fechaActualizacion": 1698422400000
+    },
+    {
+      "id": 2,
+      "titulo": "Desarrollo de Apps Móviles",
+      "contenido": "El desarrollo de aplicaciones móviles es una habilidad muy demandada en la actualidad. Aprender React Native es una excelente manera de iniciarse.",
+      "autor": "Carlos Rodríguez",
+      "fechaActualizacion": 1698336000000
+    },
+    {
+      "id": 3,
+      "titulo": "Consejos de Programación",
+      "contenido": "La práctica constante y la lectura de documentación son fundamentales para mejorar tus habilidades de programación.",
+      "autor": "Ana Martínez",
+      "fechaActualizacion": 1698249600000
+    },
+    {
+      "id": 4,
+      "titulo": "JavaScript Moderno",
+      "contenido": "ES6+ ha traído muchas mejoras al lenguaje JavaScript. Las funciones flecha y la desestructuración son características muy útiles.",
+      "autor": "Juan Pérez",
+      "fechaActualizacion": 1698163200000
+    },
+    {
+      "id": 5,
+      "titulo": "Desarrollo Frontend",
+      "contenido": "El desarrollo frontend es esencial en cualquier aplicación moderna. React Native utiliza estos conceptos para crear interfaces móviles.",
+      "autor": "Laura Sánchez",
+      "fechaActualizacion": 1698076800000
+    }
+  ]
+}
